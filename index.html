@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FrontEnd API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Post Viewer</h1>
+            <p>Post JSONPlaceholder API</p>
+        </header>
+        <div class="search-container">
+            <div class="box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Search title" autocomplete="off">
+            </div>
+        </div>
+
+
+        <div class="stats">
+            <div class="stat-item">
+                <span>Total: <strong id="totalPosts">0</strong></span>
+            </div>
+            <div class="stat-item">
+                <span>Visibles: <strong id="visiblePosts">0</strong></span>
+            </div>
+        </div>
+
+        <div id="loading" class="loading">
+            <div>Searching...</div>
+        </div>
+        <div id="postsContainer" class="posts">
+        </div>
+
+        <div id="noResults" class="no-results">
+            <h3>No se encontraron resultados</h3>
+            <p>Intenta de nuevo</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
